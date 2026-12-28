@@ -49,7 +49,7 @@ Kişisel verini satmayız, kiralamayız, pazarlama için başkalarıyla paylaşm
 Google Play, uygulama yükleme sayısı ve çökme raporları gibi toplu ve anonim istatistikleri geliştirici paneline iletebilir; bu bilgiler Google'ın kendi koşullarına tabidir ve seni kişisel olarak tanımlamaz.
 
 8. Çocukların gizliliği
-Oyun her yaştan oyuncuya uygun, aile dostu bir içerikle hazırlanmıştır. Çocuklardan bilerek kişisel veri toplamayız: hesap, sohbet ya da kişisel bilgi girişi yoktur. Reklamlar kişiselleştirilmeden gösterilir ve oyunda reklam izlemek her zaman isteğe bağlıdır. Satın almalar Google Play'in ebeveyn denetimleriyle (satın alma için onay isteme gibi) sınırlandırılabilir.
+Oyun 13 yaş ve üzeri oyunculara yöneliktir, aile dostu bir içerikle hazırlanmıştır. Çocuklardan bilerek kişisel veri toplamayız: hesap, sohbet ya da kişisel bilgi girişi yoktur. Reklamlar kişiselleştirilmeden gösterilir ve oyunda reklam izlemek her zaman isteğe bağlıdır. Satın almalar Google Play'in ebeveyn denetimleriyle (satın alma için onay isteme gibi) sınırlandırılabilir.
 
 Bir ebeveyn veya vasi olarak çocuğunla ilgili bir endişen varsa bize yazabilirsin; birlikte çözüm buluruz.
 

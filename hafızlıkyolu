@@ -1,0 +1,96 @@
+Hafızlık Yolu Gizlilik Politikası
+
+Yürürlük tarihi: 1 Ocak 2027 · Paket adı: com.hafize.hafizlikyolu
+
+Bu politika, Android için hazırlanan Hafızlık Yolu: Kur'an Ezberle uygulamasını kapsar. Geliştirici ve veri sorumlusu: Selsebil Studio. Hafızlık Yolu; Elif-Ba, tecvid ve sure ezberi için hazırlanmış bir eğitim uygulamasıdır.
+
+Uygulamayı kullanmak için hesap açman, e-posta, telefon numarası ya da fotoğraf vermen gerekmez. Uygulamada kullanıcılar arası sohbet yoktur.
+
+Telefonunda saklanan bilgiler
+
+Aşağıdakiler yalnız telefonundaki uygulama klasöründe tutulur, bize gönderilmez:
+
+Ders, ezber, tekrar ve oyun ilerlemen; ayarların.
+Ezber Ver ses kaydın (en çok 30 dakika; aşağıya bak) ve kendi eklediğin ses dosyaları.
+Söylersen doğum yılın.
+
+Bu dosyalar şifreli değildir. Uygulamayı kaldırdığında veya Android ayarlarından verilerini temizlediğinde silinir. Uygulama, Android'in otomatik yedeklemesini kullanmaz.
+
+Mikrofon (isteğe bağlı)
+
+Mikrofon izni (RECORD_AUDIO) yalnız okuyuşunu kaydetmek ve Ezber Ver için kullanılır. Kayıt, sen düğmeye basınca başlar. Ezber Ver sesini telefonun içinde, internetsiz dinler; ses bize ya da bir sunucuya gönderilmez. Bu özelliğin çalışmadığı bir telefonda, ancak sen kabul edersen telefonun kendi ses tanıma hizmeti kullanılabilir; o durumda ses, bu hizmetin (çoğunlukla Google) koşullarına göre işlenir. İzin vermezsen uygulamanın diğer bölümleri çalışmaya devam eder.
+
+Ses kayıtların ne kadar durur?
+
+Ezber Ver: Kaydın, kendini dinleyebilmen için yalnız telefonunda en çok 30 dakika durur, sonra kendiliğinden silinir. Uygulama o sırada kapalıysa kayıt, uygulamayı ilk açtığında silinir.
+Kaydının durmasını istemezsen: Ezber Ver'de ya da Ayarlar'da "Ezber kaydım 30 dakika dursun" seçeneğini kapat. Sesin, okuyuşun dinlendikten hemen sonra silinir; duran eski kayıtların da silinir.
+Elif-Ba ve Bir Nefeste Ezber: Sesin dosyaya kaydedilmez. Yalnız kendini dinlemen içindir, ardından silinir.
+Kendin dışa aktardığın bir kayıt, kaydettiğin yerde kalır; onu uygulama silemez.
+Galeri, kamera, konum, rehber
+
+Uygulama bunların hiçbirine erişmez.
+
+Reklamlar (Google AdMob)
+
+Uygulama ücretsizdir ve reklam gösterir: Oyunlar bölümünde altta küçük bir reklam, birkaç bölümde bir ve Ezber Ver bitince ara sıra tam ekran reklam çıkar. Canın bitince istersen ödüllü reklam izleyip can kazanırsın. Kur'an, Elif-Ba ve tecvid sayfalarında reklam yoktur.
+
+Reklamları Google AdMob gösterir. Google; reklam sunmak, ölçmek ve sahtekârlığı önlemek için IP adresi, cihaz modeli, işletim sistemi, dil, uygulama bilgisi, reklamla etkileşim ve izin verilen durumlarda cihaz tanımlayıcıları gibi verileri işleyebilir.
+
+Doğum yılın: İlk açılışta reklamların yaşına uygun olması için doğum yılın sorulur. Yalnız telefonunda saklanır, kimseye gönderilmez; istersen söylemezsin. 18 yaşından küçükler ve yaşını söylemeyenler için reklam istekleri çocuklara yönelik olarak işaretlenir, yalnız genel izleyiciye uygun (G) ve kişiselleştirilmemiş reklam istenir. Yetişkinlere, izin verdikleri yerlerde ilgi alanına göre reklam gösterilebilir. Rıza gereken ülkelerde Google'ın izin formu çıkar; tercihini uygulamada Ayarlar > Gizlilik > Reklam tercihlerim bölümünden değiştirebilirsin.
+
+Google Gizlilik Politikası: https://policies.google.com/privacy
+Google'ın iş ortağı sitelerde veri kullanımı: https://policies.google.com/technologies/partner-sites
+Dış bağlantılar
+
+Video ya da site bağlantısına dokunursan YouTube veya tarayıcı açılır; orada o hizmetin koşulları geçerlidir. Telefonun sesli okuma motoru kullanıldığında, motorun kendi koşulları geçerlidir.
+
+Günlük hatırlatma (isteğe bağlı)
+
+Günlük ezber hatırlatmasını açarsan seçtiğin saat telefonunda kurulur; bunun için bir sunucuya bilgi gönderilmez. Android 13 ve sonrasında bildirim izni (POST_NOTIFICATIONS) istenir. Telefon yeniden açıldığında hatırlatma kaybolmasın diye açılışta çalışma izni (RECEIVE_BOOT_COMPLETED) kullanılır. Hatırlatmayı uygulamada Ayarlar > Bildirim tercihlerim bölümünden ya da telefonunun ayarlarından kapatabilirsin.
+
+Duyurular
+
+Uygulama açılınca GitHub'da herkese açık duran küçük bir duyuru dosyasını okur. Bu istekte, her internet bağlantısında olduğu gibi, IP adresin GitHub'a ulaşır ve GitHub'ın gizlilik koşullarına göre işlenir: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement Bu sırada adın, ilerlemen veya başka bir bilgin gönderilmez.
+
+Bize yazarsan
+
+Ayarlar'daki "Yöneticiye ulaş" düğmesi telefonundaki e-posta uygulamasını açar. Bize yazarsan e-posta adresin ve mesajın bize ulaşır; yalnız sana cevap vermek için kullanırız. İstersen yazışmayı sileriz.
+
+Yapmadıklarımız
+
+Kendi sunucumuzda kişisel veri tutmayız. Ayrı bir analiz veya izleme aracı kullanmayız. Kişisel verini satmaz, kiralamaz, pazarlama için paylaşmayız. Google Play, yükleme sayısı ve çökme raporu gibi toplu istatistikleri geliştirici paneline iletebilir.
+
+Çocukların gizliliği
+
+Uygulama 13 yaş ve üzeri için hazırlanmıştır. Çocuklardan bilerek kişisel veri toplamayız. Uygulama ad, fotoğraf ya da okul bilgisi istemez. Çocuğunla ilgili bir endişen varsa bize yazabilirsin.
+
+Hakların
+
+KVKK ve GDPR kapsamında verine erişme, düzeltilmesini ve silinmesini isteme ve itiraz etme hakların vardır. Bizde sunucuda veri bulunmadığı için telefonundaki verileri uygulama içinden, uygulama verilerini temizleyerek veya uygulamayı kaldırarak kendin silebilirsin.
+
+Değişiklikler
+
+Politika değişirse güncel metin bu sayfada yayımlanır ve yürürlük tarihi yenilenir.
+
+İletişim
+
+Selsebil Studio · dinibilgilerserisi@outlook.com
+
+Hafızlık Yolu Privacy Policy (English)
+
+Effective date: 1 January 2027 · Package: com.hafize.hafizlikyolu · Developer: Selsebil Studio
+
+Hafızlık Yolu is an educational app for learning the Arabic letters, tajweed and memorising surahs. No account is needed and we run no server of our own.
+
+On your device only: progress, settings, the year of birth if you give it, and short-lived voice recordings. They are deleted when you uninstall the app or clear its data. Android auto backup is off.
+Microphone (optional): used only when you start a recording or the recitation check. Audio is processed on the device, offline. On a phone where this is not supported, the phone's own speech service may be used only if you agree. Retention: a recitation-check recording stays on the phone for at most 30 minutes and is then deleted automatically (if the app is closed, on the next launch). If you turn this off, it is deleted right after the check. In the Elif-Ba lessons your voice is never saved; it is only played back to you and then discarded.
+No access to photos, camera, location or contacts.
+Ads: the app is free and shows banner, interstitial and optional rewarded ads in the games section and after the recitation check, served by Google AdMob, which may process data such as IP address, device model, OS, language, app information, ad interactions and, where permitted, device identifiers. On first launch we ask for the year of birth; it stays on the device and may be declined. For users under 18 or of unknown age, requests are tagged as child-directed, limited to G-rated content and not personalised. Adults may see personalised ads where they have consented. See https://policies.google.com/privacy
+External links: opening a video or web link starts YouTube or your browser, where that service's own terms apply.
+Daily reminder (optional): scheduled on your device only. It needs the notification permission on Android 13+ and is restored after a restart.
+Announcements: on launch the app reads a small public text file on GitHub, which receives your IP address as with any web request. Nothing else is sent.
+If you write to us: the contact button opens your own e-mail app. We receive your address and message and use them only to answer you; we delete them on request.
+Children: the app is intended for ages 13 and over. We do not knowingly collect personal data from children.
+Your rights: you can delete all data in the app or by uninstalling it.
+
+Contact: dinibilgilerserisi@outlook.com

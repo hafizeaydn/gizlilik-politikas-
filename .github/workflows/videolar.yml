@@ -1,0 +1,53 @@
+# Kanala yeni "... | Hatim Serisi #10" ya da "... | Ezber Serisi #113" videosu gelince
+# hafizlikyolu-videolar.txt dosyasını kendiliğinden günceller. Uygulama o dosyayı okur.
+name: Videolar
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kanaldaki yeni videoları ekle
+        run: |
+          cat > /tmp/v.py <<'P'
+          import re, sys, time, urllib.request, xml.etree.ElementTree as E
+          D = "hafizlikyolu-videolar.txt"
+          U = "https://www.youtube.com/feeds/videos.xml?channel_id=UCwq-ZjCedJYatHqJ0uIdqqw"
+          for deneme in range(4):
+              try:
+                  kok = E.fromstring(urllib.request.urlopen(U, timeout=30).read())
+                  break
+              except Exception as e:
+                  print("YouTube yanıt vermedi:", e)
+                  if deneme == 3: sys.exit(0)
+                  time.sleep(20)
+          n = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015"}
+          yazi = open(D, encoding="utf-8-sig").read()
+          var = {(t, int(s)) for t, s in re.findall(r"(?m)^\s*(dinle|ezberle)\s+(\d+)\s", yazi)}
+          yeni = []
+          for g in reversed(kok.findall("a:entry", n)):
+              ad = g.findtext("a:title", "", n)
+              m = re.search(r"(Hatim|Ezber)\s+Serisi\s*#\s*(\d+)", ad, re.I)
+              if not m or not 1 <= int(m[2]) <= 114: continue
+              k = ("dinle" if m[1].lower() == "hatim" else "ezberle", int(m[2]))
+              if k in var: continue
+              var.add(k)
+              yeni.append("%s %d https://www.youtube.com/watch?v=%s" % (*k, g.findtext("y:videoId", "", n)))
+          if yeni:
+              open(D, "w", encoding="utf-8").write(yazi.rstrip() + "\n" + "\n".join(yeni) + "\n")
+          print("Eklenen:", yeni or "yok")
+          P
+          python3 /tmp/v.py
+      - name: Kaydet
+        run: |
+          git add hafizlikyolu-videolar.txt
+          git diff --cached --quiet && exit 0
+          git config user.name "video listesi"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Yeni videolar eklendi"
+          git push

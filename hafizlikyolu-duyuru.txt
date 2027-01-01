@@ -1,0 +1,3 @@
+# Duyurunu bu satırların altına yaz. Başında # olan satırlar uygulamada görünmez.
+# İlk satır başlık olur, altındakiler yazı. Duyuru bitince yazdığını sil.
+# Bu dosyayı herkes görebilir, özel bir şey yazma.
